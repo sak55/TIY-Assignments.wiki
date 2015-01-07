@@ -19,6 +19,8 @@
 <li>After learning about the concept of Growth Mindset vs. Fixed Mindset, I make a conscience decision to bring a Growth Mindset to the course.</li>
 </ul>
 
+### Draft Outline for a 3 Point Essay on Fixed vs. Growth Mindset
+
 <ol>
 <li>Introduction</li>
     <ol> 
