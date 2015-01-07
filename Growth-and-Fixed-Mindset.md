@@ -11,3 +11,27 @@
 <li>Praised for Effort</li>
 <li>Your Brain actually grows</li>
 </ul>
+
+<li>How I relate</li>
+<ul>
+<li></li>
+<li></li>
+<li></li>
+</ul>
+
+<ol>
+<li>Introduction</li>
+    <ol> 
+    <li></li>
+    </ol>
+<li>Three main points</li>
+    <ol> 
+    <li></li>
+    <li></li>
+    <li></li>
+    </ol>
+<li>Conclusion</li>
+    <ol>
+    <li></li>
+    </ol>
+</ol>
