@@ -14,9 +14,9 @@
 
 <li>How I relate</li>
 <ul>
-<li></li>
-<li></li>
-<li></li>
+<li>My whole life I have heard that some people have it and some don't (Fixed Mindset).</li>
+<li>I have always believed with hard work I can accomplish anything (Growth Mindset). </li>
+<li>After learning about the concept of Growth Mindset vs. Fixed Mindset, I make a conscience decision to bring a Growth Mindset to the course.</li>
 </ul>
 
 <ol>
