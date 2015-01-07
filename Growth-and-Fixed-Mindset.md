@@ -22,16 +22,18 @@
 <ol>
 <li>Introduction</li>
     <ol> 
-    <li></li>
+    <li>Carol Dweck introduces the concept of Fixed vs. Growth Mindset.</li>
+    <li>Explain what each are.</li>
+    <li>introduce that it is a choice.</li>
     </ol>
 <li>Three main points</li>
     <ol> 
-    <li></li>
-    <li></li>
-    <li></li>
+    <li>Explain Fixed Mindset in depth</li>
+    <li>Explain Growth Mindset in depth</li>
+    <li>Explain why I will be more successful that I chose to have a Growth Mindset</li>
     </ol>
 <li>Conclusion</li>
-    <ol>
-    <li></li>
+    <ol> 
+    <li>Explain how Growth Mindset is a choice and that I made one by attending the Iron Yard.</li>
     </ol>
 </ol>
