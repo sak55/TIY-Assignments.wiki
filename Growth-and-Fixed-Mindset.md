@@ -39,3 +39,24 @@
     <li>Explain how Growth Mindset is a choice and that I made one by attending the Iron Yard.</li>
     </ol>
 </ol>
+
+
+### A Rough Draft
+
+<p>
+Carol Dweck, one of the worlds leading experts in motivation has introduced the concept of Fixed vs. Growth Mindset.  What seems so simplistic in theory we wonder why we havent thought of it prior.  She explains in one of many online video that having a Fixed mindset is the belief that we are born with an absolute level of intelligence. Dr. Dweck then introduced the concept of Growth mindset and that intelligence is mostly based on motivation. I believe that once the concepts are introduced that having a growth mindset is a choice.
+</p>
+
+<p>
+Explain Fixed Mindset in depth
+</p>
+<p>
+Explain Growth Mindset in depth
+</p>
+<p>
+Explain why I will be more successful that I chose to have a Growth Mindset
+</p>
+
+<p>
+Explain how Growth Mindset is a choice and that I made one by attending the Iron Yard.  
+</p>
